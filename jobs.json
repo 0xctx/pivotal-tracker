@@ -19,25 +19,31 @@
   "last_status": "ok"
  },
  "note": {
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-18T22:27:19Z",
+  "last_start": "2026-12-18T22:26:59Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+  "run": "50401501454",
+  "waiting": {}
  },
  "site": {
   "defer_since": null,
   "defers": 0,
   "every": null,
   "kind": "script",
-  "last_end": "2026-12-18T21:26:35Z",
-  "last_start": "2026-12-18T21:26:15Z",
+  "last_end": "2026-12-18T22:27:19Z",
+  "last_start": "2026-12-18T22:26:59Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50391692676",
-  "waiting": {
-   "goal": "2026-12-18T22:26:39Z"
-  }
+  "run": "50401501454",
+  "waiting": {}
  },
  "tracker": {
   "missing": [
