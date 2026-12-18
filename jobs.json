@@ -1,6 +1,17 @@
 {
  "collect": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "1h",
+  "kind": "script",
+  "last_end": "2026-12-18T22:26:39Z",
+  "last_start": "2026-12-18T22:26:23Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50401411188",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -24,7 +35,9 @@
   "next_try": null,
   "reason": "",
   "run": "50391692676",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-18T22:26:39Z"
+  }
  },
  "tracker": {
   "missing": [
