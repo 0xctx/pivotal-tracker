@@ -36,16 +36,14 @@
   "defers": 0,
   "every": null,
   "kind": "script",
-  "last_end": "2026-12-20T06:28:22Z",
-  "last_start": "2026-12-20T06:28:03Z",
+  "last_end": "2026-12-20T13:27:36Z",
+  "last_start": "2026-12-20T13:27:22Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50591197551",
-  "waiting": {
-   "goal": "2026-12-20T13:26:59Z"
-  }
+  "run": "50631149891",
+  "waiting": {}
  },
  "tracker": {
   "missing": [
