@@ -502,5 +502,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "collect-1",
+"job": "collect",
+"status": "ok",
+"start": "2026-12-21T02:12:42Z",
+"end": "2026-12-21T02:12:46Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "50712628234",
+"reason": "",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
