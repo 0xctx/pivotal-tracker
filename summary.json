@@ -23,14 +23,12 @@
   "site": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-22T16:53:00Z",
-   "last_start": "2026-12-22T16:52:45Z",
+   "last_end": "2026-12-22T22:03:23Z",
+   "last_start": "2026-12-22T22:03:07Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-22T22:02:42Z"
-   }
+   "waiting": {}
   },
   "tracker": {
    "every": null,
@@ -820,8 +818,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-22T22:03:10Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51181408054",
+   "start": "2026-12-22T22:03:07Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-22T22:02:42Z"
+ "updated": "2026-12-22T22:03:23Z"
 }
