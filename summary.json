@@ -23,14 +23,12 @@
   "site": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-24T18:50:06Z",
-   "last_start": "2026-12-24T18:49:54Z",
+   "last_end": "2026-12-24T23:31:17Z",
+   "last_start": "2026-12-24T23:31:00Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-24T23:30:28Z"
-   }
+   "waiting": {}
   },
   "tracker": {
    "every": null,
@@ -44,27 +42,6 @@
   }
  },
  "runs": [
-  {
-   "emitted": 0,
-   "end": "2026-12-18T22:26:59Z",
-   "gpu": null,
-   "issue": null,
-   "items_failed": 0,
-   "items_ok": 0,
-   "job": "note",
-   "leg": "note-1",
-   "merged": null,
-   "model": null,
-   "pr": null,
-   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-   "review": null,
-   "rounds": null,
-   "run": "50401501454",
-   "start": "2026-12-18T22:26:59Z",
-   "status": "needs-setup",
-   "verdict": null,
-   "verify": null
-  },
   {
    "emitted": 0,
    "end": "2026-12-19T01:22:33Z",
@@ -1093,8 +1070,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-24T23:31:04Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51686657752",
+   "start": "2026-12-24T23:31:00Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T23:30:28Z"
+ "updated": "2026-12-24T23:31:17Z"
 }
