@@ -3,8 +3,8 @@
   "collect": {
    "every": "1h",
    "kind": "script",
-   "last_end": "2026-12-23T23:03:30Z",
-   "last_start": "2026-12-23T23:03:14Z",
+   "last_end": "2026-12-24T03:21:32Z",
+   "last_start": "2026-12-24T03:21:06Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -28,7 +28,9 @@
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {}
+   "waiting": {
+    "goal": "2026-12-24T03:21:32Z"
+   }
   },
   "tracker": {
    "every": null,
@@ -1007,8 +1009,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-24T03:21:13Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "collect",
+   "leg": "collect-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51499530695",
+   "start": "2026-12-24T03:21:06Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-23T23:04:20Z"
+ "updated": "2026-12-24T03:21:32Z"
 }
