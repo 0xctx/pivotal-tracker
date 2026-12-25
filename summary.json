@@ -23,14 +23,12 @@
   "site": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-25T13:56:46Z",
-   "last_start": "2026-12-25T13:56:32Z",
+   "last_end": "2026-12-25T19:55:01Z",
+   "last_start": "2026-12-25T19:54:47Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-25T19:54:29Z"
-   }
+   "waiting": {}
   },
   "tracker": {
    "every": null,
@@ -44,27 +42,6 @@
   }
  },
  "runs": [
-  {
-   "emitted": 0,
-   "end": "2026-12-19T14:16:19Z",
-   "gpu": null,
-   "issue": null,
-   "items_failed": 0,
-   "items_ok": 0,
-   "job": "site",
-   "leg": "site-1",
-   "merged": null,
-   "model": null,
-   "pr": null,
-   "reason": "",
-   "review": null,
-   "rounds": null,
-   "run": "50497713058",
-   "start": "2026-12-19T14:16:14Z",
-   "status": "ok",
-   "verdict": null,
-   "verify": null
-  },
   {
    "emitted": 0,
    "end": "2026-12-19T18:35:17Z",
@@ -1093,8 +1070,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-25T19:54:50Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51839575918",
+   "start": "2026-12-25T19:54:47Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T19:54:29Z"
+ "updated": "2026-12-25T19:55:01Z"
 }
