@@ -1,4 +1,9 @@
 {
- "errors": {},
- "time": "2026-12-26T00:06:17Z"
+ "errors": {
+  "claude-code-stars": "HTTPError: HTTP Error 403: rate limit exceeded",
+  "codex-stars": "HTTPError: HTTP Error 403: rate limit exceeded",
+  "gemini-cli-stars": "HTTPError: HTTP Error 403: rate limit exceeded",
+  "pivotal-stars": "HTTPError: HTTP Error 403: rate limit exceeded"
+ },
+ "time": "2026-12-26T06:00:01Z"
 }
